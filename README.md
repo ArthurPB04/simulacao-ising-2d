@@ -23,17 +23,6 @@ no estilo do artigo anexado, usando Monte Carlo com algoritmo de Metropolis.
 
 As mesmas figuras tambem foram salvas em PDF dentro de `output/graficos`.
 
-## Como rerodar
-
-```powershell
-& "C:\Users\Guilherme\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe" simulacao_ising2d.py --output output --workers 6
-```
-
-Para um teste rapido:
-
-```powershell
-& "C:\Users\Guilherme\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe" simulacao_ising2d.py --quick --output output_quick --workers 6
-```
 
 Os defaults finais usam `350` varreduras de equilibrio e `550` de amostragem por temperatura,
 medindo a cada `5` varreduras.
